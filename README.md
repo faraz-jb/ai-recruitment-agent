@@ -31,12 +31,26 @@ Candidates can check their status 24/7 via **Telegram or WhatsApp** ("what's my 
 
 → https://recruit.aiinvention.tech
 
-## Deploy one for your company
+*(Apply with any PDF resume — the agent scores it live and shows the pipeline in action.)*
 
-This is a **white-label** solution — we deploy a branded instance for your organization with your own LLM key (BYOK), Airtable, and Calendly.
+## Get one for your company
 
-**Contact:** hello@aiinvention.tech
+We deploy a **white-label** instance for your organization — your branding, your role, your scoring criteria.
+
+**How it works:**
+1. **You tell us** your role + requirements (skills, experience, what matters)
+2. **We deploy** a branded agent with your criteria (7 days)
+3. **Candidates apply** — the agent screens, scores, schedules, and emails automatically
+4. **You review** the ranked shortlist on your dashboard
+
+**Pricing:** one-time setup + affordable monthly. BYOK — use your own AI key, no hidden API costs.
+
+### Start now
+- 📧 **Email:** hello@aiinvention.tech
+- 💬 **WhatsApp:** +60 18-901 6974
+
+*Tell us your role + hiring volume — we'll send a proposal within 24 hours.*
 
 ---
 
-*Built by **AI Invention** — AI automation agency. Proprietary product; demo available on request.*
+*Built by **AI Invention** — AI automation agency. Proprietary white-label product; demo available on request.*
